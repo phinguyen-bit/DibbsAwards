@@ -6,4 +6,4 @@ Download the current Setup from [GitHub Releases](https://github.com/phinguyen-b
 
 If you are moving from version 2.2.0 or older, install the public Setup once into the existing PCM Awards installation. Existing local settings and data carry forward. Enter your own CAGE and working folders on a fresh installation. Using PCMDataService requires a server descriptor from the administrator and an approved Windows device.
 
-This repository distributes Windows installers and the corresponding third-party source packages and notices. The application connects only to the PCMDataService endpoint you configure.
+This repository distributes Windows installers and the corresponding third-party source packages and notices. For job data and notifications, the application uses the PCMDataService endpoint you configure.
